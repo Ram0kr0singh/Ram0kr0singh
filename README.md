@@ -37,25 +37,36 @@ If you want to see how I practice problem solving, find me on [LeetCode](https:/
 
 ## 🚀 Featured projects
 
-- 🧪 [**Self-Verifying AI**](https://github.com/Harsh0012-ux/Self-Verifying-AI): research prototype that generates multiple code candidates, tests them in an isolated Docker sandbox, and selects one using execution evidence. The repo reports 92% to 100% task success on a 25-task HumanEval run.
+- 🧪 [**Self-Verifying AI**](https://github.com/Harsh0012-ux/Self-Verifying-AI): Research prototype that generates multiple code candidates, tests them in an isolated Docker sandbox, and selects one using execution evidence. The repo reports 92% to 100% task success on a 25-task HumanEval run.
+
 - 🛡️ [**BrandShield**](https://github.com/Ram0kr0singh/BrandShieldWEB): Digital Risk Protection platform with brand profiling, social and app store monitoring, and look-alike detection. I built the backend (FastAPI, PostgreSQL, Docker) in 24 hours. It runs on synthetic data and is a prototype, not a live takedown service.
+
 - 🩺 [**Multiple Disease Prediction**](https://github.com/Ram0kr0singh/multiple-disease-prediction-app): Streamlit app that predicts diabetes, heart disease and Parkinson's using scikit-learn (linear SVM and logistic regression, 77% to 87% test accuracy). Includes one-click demo samples, feature-contribution charts and light/dark themes. Built with [Harsh](https://github.com/Harsh0012-ux) at Hack 5.0; [live demo](https://multiple-disease-prediction-app-by-ram0kr0singh.streamlit.app/). Educational demo, not a medical diagnosis.
+
 - 📡 [**RSSI Robot Navigation**](https://github.com/Ram0kr0singh/RSSI-Based-Gradient-Descent-Approach-for-Collaborative-Robot-Localization-and-Navigation): GPS-free robot that navigates toward a Wi-Fi signal source using RSSI, with ultrasonic obstacle avoidance and IMU heading correction on ESP8266 (~$12–18 per unit). 95% navigation success in 20 hardware trials at 2–3 m starts. Paper accepted at **SASIGD 2026**.
 
 ## 🏆 Highlights
 
-- 🥇 **Smart India Hackathon 2026**: team leader, internal round selected for the next stage
-- 📄 **SASIGD 2026**: research paper accepted
-- 🧩 Regular DSA practice on LeetCode and GeeksforGeeks
+- 🥇 **Smart India Hackathon 2026**: Team leader, internal round selected for the next stage.
+- 📄 **SASIGD 2026**: Research paper accepted.
+- 🧩 Regular DSA practice on LeetCode and GeeksforGeeks.
 
 ## 📊 GitHub stats
 
 <p align="left">
   <a href="https://github.com/Ram0kr0singh">
-    <img height="165" alt="Ram's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Ram0kr0singh&show_icons=true&theme=dark&hide_border=true" />
+    <img
+      height="165"
+      alt="Ram's GitHub stats"
+      src="https://github-stats-extended.vercel.app/api?username=Ram0kr0singh&show_icons=true&theme=dark&hide_border=true"
+    />
   </a>
   <a href="https://github.com/Ram0kr0singh">
-    <img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ram0kr0singh&layout=compact&theme=dark&hide_border=true&card_width=380" />
+    <img
+      height="165"
+      alt="Top languages"
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ram0kr0singh&layout=compact&theme=dark&hide_border=true&card_width=380"
+    />
   </a>
 </p>
 
@@ -69,7 +80,7 @@ If you want to see how I practice problem solving, find me on [LeetCode](https:/
 
 ## ✨ Fun facts
 
-- I enjoy hackathons: 24-48-52 hours, a hard problem, and a working demo at the end
+- I enjoy hackathons: 24-48-52 hours, a hard problem, and a working demo at the end.
 
 ---
 
