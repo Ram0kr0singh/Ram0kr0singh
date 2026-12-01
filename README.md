@@ -23,12 +23,19 @@ If you want to see how I practice problem solving, find me on [LeetCode](https:/
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
+[![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)](https://pytest.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
+[![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/)
+[![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white)](https://github.com/facebookresearch/faiss)
 [![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)](https://www.arduino.cc/)
 [![ESP8266](https://img.shields.io/badge/ESP8266-E7352C?style=for-the-badge&logo=espressif&logoColor=white)](https://www.espressif.com/)
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
@@ -41,7 +48,7 @@ If you want to see how I practice problem solving, find me on [LeetCode](https:/
 
 - 🛡️ [**BrandShield**](https://github.com/Ram0kr0singh/BrandShieldWEB): Digital Risk Protection platform with brand profiling, social and app store monitoring, and look-alike detection. I built the backend (FastAPI, PostgreSQL, Docker) in 24 hours. It runs on synthetic data and is a prototype, not a live takedown service.
 
-- 🩺 [**Multiple Disease Prediction**](https://github.com/Ram0kr0singh/multiple-disease-prediction-app): Streamlit app that predicts diabetes, heart disease and Parkinson's using scikit-learn (linear SVM and logistic regression, 77% to 87% test accuracy). Includes one-click demo samples, feature-contribution charts and light/dark themes. Built with [Harsh](https://github.com/Harsh0012-ux) at Hack 5.0; [live demo](https://multiple-disease-prediction-app-by-ram0kr0singh.streamlit.app/). Educational demo, not a medical diagnosis.
+- 🔎 [**Semantic Search Engine**](https://github.com/Ram0kr0singh/semantic-search-engine): Searches academic papers and uploaded documents with six retrieval methods (TF-IDF, BM25, MiniLM, MPNet, hybrid and reranking), compared side by side. Built with FastAPI, React and FAISS, and evaluated on the SciFact and FiQA benchmarks; on FiQA, MPNet scored 0.50 nDCG@10 against 0.22 for BM25.
 
 - 📡 [**RSSI Robot Navigation**](https://github.com/Ram0kr0singh/RSSI-Based-Gradient-Descent-Approach-for-Collaborative-Robot-Localization-and-Navigation): GPS-free robot that navigates toward a Wi-Fi signal source using RSSI, with ultrasonic obstacle avoidance and IMU heading correction on ESP8266 (~$12–18 per unit). 95% navigation success in 20 hardware trials at 2–3 m starts. Paper accepted at **SASIGD 2026**.
 
