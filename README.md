@@ -46,9 +46,9 @@ If you want to see how I practice problem solving, find me on [LeetCode](https:/
 
 - 🧪 [**Self-Verifying AI**](https://github.com/Harsh0012-ux/Self-Verifying-AI): Research prototype that generates multiple code candidates, tests them in an isolated Docker sandbox, and selects one using execution evidence. The repo reports 92% to 100% task success on a 25-task HumanEval run.
 
-- 🛡️ [**BrandShield**](https://github.com/Ram0kr0singh/BrandShieldWEB): Digital Risk Protection platform with brand profiling, social and app store monitoring, and look-alike detection. I built the backend (FastAPI, PostgreSQL, Docker) in 24 hours. It runs on synthetic data and is a prototype, not a live takedown service.
-
 - 🔎 [**Semantic Search Engine**](https://github.com/Ram0kr0singh/semantic-search-engine): Searches academic papers and uploaded documents with six retrieval methods (TF-IDF, BM25, MiniLM, MPNet, hybrid and reranking), compared side by side. Built with FastAPI, React and FAISS, and evaluated on the SciFact and FiQA benchmarks; on FiQA, MPNet scored 0.50 nDCG@10 against 0.22 for BM25.
+
+- 🛡️ [**BrandShield**](https://github.com/Ram0kr0singh/BrandShieldWEB): Digital Risk Protection platform with brand profiling, social and app store monitoring, and look-alike detection. I built the backend (FastAPI, PostgreSQL, Docker) in 24 hours. It runs on synthetic data and is a prototype, not a live takedown service.
 
 - 📡 [**RSSI Robot Navigation**](https://github.com/Ram0kr0singh/RSSI-Based-Gradient-Descent-Approach-for-Collaborative-Robot-Localization-and-Navigation): GPS-free robot that navigates toward a Wi-Fi signal source using RSSI, with ultrasonic obstacle avoidance and IMU heading correction on ESP8266 (~$12–18 per unit). 95% navigation success in 20 hardware trials at 2–3 m starts. Paper accepted at **SASIGD 2026**.
 
